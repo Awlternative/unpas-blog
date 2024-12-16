@@ -6,7 +6,16 @@
     align="right"
     src="https://github.com/user-attachments/assets/438374ac-2c9b-44bf-a153-98790f07e66e" 
     alt="suprised" 
-    style="width: 732px; height: auto;" 
+    style="width: 532px; height: auto;" 
   />
 
+
+```php
+
+composer install
+php artisan key:generate
+
+php artisan ser
+
+```
 </div>  
